@@ -4,7 +4,7 @@
 requests==2.31.0
 
 # Environment variable management
-python-dotenv==1.0.1
+python-dotenv==1.2.2
 
 # OpenAI API client
 openai==1.54.3
